@@ -9,8 +9,6 @@ from rich.console import Console
 
 # Load environment variables
 load_dotenv()
-load_dotenv(os.path.join(os.path.dirname(__file__), '..', '..', 'ai-agent-coursework', '.env'))
-load_dotenv(r'C:\Users\Гульшат\ai-agent-coursework\.env')
 
 # Initialize Rich Console
 console = Console()
